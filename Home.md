@@ -6,5 +6,7 @@
 [Whizlabs Practice Test](https://www.whizlabs.com/learn/course/microsoft-azure-az-900/)  -  [SCREENSHOT](https://user-images.githubusercontent.com/13232792/73329197-a9ca2380-4282-11ea-9616-e6646b0fd586.png)<br>
 [Prepration Blog](https://medium.com/weareservian/azure-az-900-exam-preparation-guide-how-to-pass-in-3-days-dabf5534507a)<br>
 
+## [AZ-300](https://github.com/mohitora/Azure/wiki/AZ-300)
 
 
+## [AZ-301](https://github.com/mohitora/Azure/wiki/AZ-300)
