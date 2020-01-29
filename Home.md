@@ -1,1 +1,3 @@
-Welcome to the Azure wiki!
+# Azure Certifications
+
+[AZ-900][1] (number reference)
